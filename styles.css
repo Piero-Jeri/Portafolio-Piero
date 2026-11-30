@@ -297,6 +297,7 @@ h1 {
 
 .hero-art {
   position: relative;
+  perspective: 1000px;
 }
 
 .hero-art::before {
@@ -316,17 +317,17 @@ h1 {
   width: 100%;
   height: auto;
   filter: drop-shadow(0 36px 60px rgba(0, 0, 0, 0.4));
+  transform: rotateX(calc(var(--tilt-y, 0) * 1deg)) rotateY(calc(var(--tilt-x, 0) * 1deg));
+  transition: transform 0.3s ease-out;
+  will-change: transform;
 }
 
-.float-rocket,
 .float-a,
-.float-b {
+.float-b,
+.float-gamepad,
+.coin {
   transform-box: fill-box;
   transform-origin: center;
-}
-
-.float-rocket {
-  animation: floaty 6s ease-in-out infinite;
 }
 
 .float-a {
@@ -337,10 +338,76 @@ h1 {
   animation: floaty 9s ease-in-out infinite reverse;
 }
 
+.float-gamepad {
+  animation: floaty 8.5s ease-in-out infinite;
+}
+
+.coin {
+  animation: coinBob 3.4s ease-in-out infinite;
+}
+
 .twinkle {
   transform-box: fill-box;
   transform-origin: center;
   animation: twinkle 3.6s ease-in-out infinite;
+}
+
+.arcade-btn {
+  cursor: pointer;
+  outline: none;
+  transition: filter 0.2s ease;
+}
+
+.arcade-btn:hover {
+  filter: brightness(1.1);
+}
+
+.arcade-btn:focus-visible .jump-ring {
+  stroke: var(--cream);
+  stroke-opacity: 1;
+}
+
+.jump-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ringPulse 2.6s ease-out infinite;
+}
+
+.pixel-hero {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  cursor: pointer;
+}
+
+.pixel-hero.is-jumping {
+  animation: heroJump 0.55s cubic-bezier(0.3, 0.7, 0.4, 1);
+}
+
+.art-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 16px 0 0;
+  font-size: 0.74rem;
+  color: var(--muted-dim);
+  text-align: center;
+}
+
+.key {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border: 1px solid rgba(243, 240, 231, 0.16);
+  border-bottom-width: 2px;
+  border-radius: 8px;
+  background: rgba(243, 240, 231, 0.03);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 /* ---------- Footer ---------- */
@@ -425,6 +492,43 @@ h1 {
   }
 }
 
+@keyframes heroJump {
+  0% {
+    transform: translateY(0);
+  }
+  35% {
+    transform: translateY(-30px);
+  }
+  58% {
+    transform: translateY(-30px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes coinBob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes ringPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  75%,
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
 @keyframes pulse {
   0% {
     box-shadow: 0 0 0 0 rgba(53, 214, 164, 0.5);
@@ -480,6 +584,12 @@ h1 {
 @media (max-width: 430px) {
   h1 {
     font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .status-extra {
+    display: none;
   }
 }
 
