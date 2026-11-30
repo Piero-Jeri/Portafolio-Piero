@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090d" />
+  <meta name="description" content="Piero Jerí — Diseño con carácter, código con alma. Portafolio de diseño y desarrollo de experiencias digitales." />
+  <title>Piero Jerí — Diseño con carácter, código con alma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow--emerald" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--coral" aria-hidden="true"></div>
+  <div class="page-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#inicio" aria-label="Piero Jerí, ir al inicio">piero<span class="logo-dot">.</span></a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="nav-cta" href="#contacto">
+        Hablemos
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <span class="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Disponible para nuevos proyectos
+        </span>
+
+        <h1>Diseño con <span class="hl-coral">carácter</span>.<br />Código con <span class="hl-emerald">alma</span>.</h1>
+
+        <p class="hero-lead">
+          Soy Piero Jerí, diseñador y desarrollador. Convierto ideas complejas en
+          experiencias digitales simples, coloridas y memorables.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#proyectos">
+            Explorar proyectos
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal reveal--delay">
+        <svg viewBox="0 0 720 640" role="img" aria-labelledby="artTitle artDesc">
+          <title id="artTitle">Cohete despegando desde una ventana de navegador</title>
+          <desc id="artDesc">Ilustración plana en tonos pastel sobre fondo negro: un navegador con gráficos y un cohete despegando entre formas geométricas y destellos.</desc>
+
+          <defs>
+            <clipPath id="browserClip">
+              <rect x="178" y="236" width="368" height="268" rx="26" />
+            </clipPath>
+          </defs>
+
+          <!-- Órbita punteada -->
+          <ellipse cx="360" cy="330" rx="316" ry="220" transform="rotate(-14 360 330)"
+                   fill="none" stroke="#F3F0E7" stroke-opacity="0.1" stroke-width="2"
+                   stroke-dasharray="3 14" stroke-linecap="round" />
+
+          <!-- Formas pastel detrás del panel -->
+          <circle cx="612" cy="150" r="76" fill="#35D6A4" />
+          <circle cx="596" cy="128" r="18" fill="#FFD9A8" />
+          <circle cx="92" cy="512" r="54" fill="#FF7A6B" />
+          <rect x="46" y="288" width="82" height="82" rx="26" fill="#C9C2F5" transform="rotate(18 87 329)" />
+          <circle cx="610" cy="606" r="18" fill="#FFD9A8" />
+          <circle cx="628" cy="214" r="8" fill="#FF7A6B" stroke="#161D38" stroke-width="4" />
+
+          <!-- Panel principal -->
+          <rect x="62" y="88" width="596" height="504" rx="54" fill="#161D38" stroke="#F3F0E7" stroke-opacity="0.06" stroke-width="2" />
+
+          <!-- Ventana de navegador -->
+          <g transform="rotate(-3 362 370)">
+            <rect x="178" y="236" width="368" height="268" rx="26" fill="#F3F0E7" />
+            <g clip-path="url(#browserClip)">
+              <rect x="178" y="236" width="368" height="52" fill="#E7E2D3" />
+              <rect x="266" y="252" width="152" height="20" rx="10" fill="#F3F0E7" />
+              <rect x="280" y="259" width="72" height="6" rx="3" fill="#C8C2B1" />
+            </g>
+            <circle cx="204" cy="262" r="6" fill="#FF7A6B" />
+            <circle cx="224" cy="262" r="6" fill="#FFD9A8" />
+            <circle cx="244" cy="262" r="6" fill="#35D6A4" />
+
+            <!-- Contenido de la ventana -->
+            <rect x="202" y="310" width="92" height="24" rx="12" fill="#A7EDD5" />
+            <circle cx="218" cy="322" r="5" fill="#FF7A6B" />
+            <rect x="230" y="318" width="50" height="8" rx="4" fill="#12352A" opacity="0.7" />
+
+            <rect x="202" y="352" width="230" height="18" rx="9" fill="#1B2340" />
+            <rect x="202" y="380" width="164" height="18" rx="9" fill="#1B2340" />
+
+            <rect x="202" y="426" width="24" height="44" rx="8" fill="#C9C2F5" />
+            <rect x="240" y="402" width="24" height="68" rx="8" fill="#35D6A4" />
+            <rect x="278" y="382" width="24" height="88" rx="8" fill="#FF7A6B" />
+            <rect x="316" y="414" width="24" height="56" rx="8" fill="#FFD9A8" />
+
+            <rect x="372" y="424" width="152" height="46" rx="23" fill="#FF7A6B" />
+            <rect x="392" y="443" width="62" height="8" rx="4" fill="#FFF3EC" />
+            <circle cx="496" cy="447" r="11" fill="#F3F0E7" />
+            <path d="M 492 452 L 500 444 M 493 444 L 500 444 L 500 451" stroke="#1B2340" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+
+            <path d="M 520 462 L 546 472 L 535 476 L 540 488 L 534 491 L 529 479 L 520 486 Z"
+                  fill="#1B2340" stroke="#F3F0E7" stroke-width="3" stroke-linejoin="round" />
+          </g>
+
+          <!-- Cohete despegando desde la ventana -->
+          <g transform="translate(508 168) rotate(24)">
+            <g class="float-rocket">
+              <path d="M -13 74 C -20 96 -10 112 0 128 C 10 112 20 96 13 74 Z" fill="#FFD9A8" />
+              <path d="M -7 76 C -10 90 -4 98 0 106 C 4 98 10 90 7 76 Z" fill="#FF7A6B" />
+              <path d="M -28 26 L -58 66 L -28 60 Z" fill="#FF7A6B" stroke="#FF7A6B" stroke-width="6" stroke-linejoin="round" />
+              <path d="M 28 26 L 58 66 L 28 60 Z" fill="#FF7A6B" stroke="#FF7A6B" stroke-width="6" stroke-linejoin="round" />
+              <path d="M 0 -96 C 20 -66 30 -28 30 14 L 30 62 C 30 72 18 78 0 78 C -18 78 -30 72 -30 62 L -30 14 C -30 -28 -20 -66 0 -96 Z" fill="#F3F0E7" />
+              <path d="M 0 -96 C 10 -80 17 -64 21 -46 L -21 -46 C -17 -64 -10 -80 0 -96 Z" fill="#FF7A6B" />
+              <rect x="-30" y="50" width="60" height="10" fill="#35D6A4" />
+              <circle cx="0" cy="10" r="17" fill="#1B2340" />
+              <circle cx="-5" cy="5" r="5" fill="#A7EDD5" />
+            </g>
+          </g>
+
+          <!-- Tarjeta flotante menta -->
+          <g transform="translate(40 168)">
+            <g class="float-a">
+              <rect width="158" height="68" rx="22" fill="#A7EDD5" />
+              <circle cx="34" cy="34" r="17" fill="#12352A" />
+              <path d="M 27 34 L 32 39 L 42 28" fill="none" stroke="#A7EDD5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="62" y="24" width="66" height="8" rx="4" fill="#12352A" opacity="0.85" />
+              <rect x="62" y="40" width="42" height="8" rx="4" fill="#12352A" opacity="0.4" />
+            </g>
+          </g>
+
+          <!-- Tarjeta flotante lavanda -->
+          <g transform="translate(516 512)">
+            <g class="float-b">
+              <rect width="154" height="72" rx="22" fill="#C9C2F5" />
+              <path d="M 34 20 Q 37 33 48 36 Q 37 39 34 52 Q 31 39 20 36 Q 31 33 34 20 Z" fill="#1B2340" />
+              <rect x="60" y="26" width="64" height="8" rx="4" fill="#1B2340" opacity="0.85" />
+              <rect x="60" y="42" width="38" height="8" rx="4" fill="#1B2340" opacity="0.4" />
+            </g>
+          </g>
+
+          <!-- Destellos -->
+          <g fill="#F3F0E7">
+            <path d="M 128 140 Q 130 148 138 150 Q 130 152 128 160 Q 126 152 118 150 Q 126 148 128 140 Z" class="twinkle" />
+            <path d="M 592 96 Q 593 101 598 102 Q 593 103 592 108 Q 591 103 586 102 Q 591 101 592 96 Z" fill="#FFD9A8" />
+            <path d="M 96 376 Q 98 384 106 386 Q 98 388 96 396 Q 94 388 86 386 Q 94 384 96 376 Z" fill="#FFD9A8" />
+          </g>
+          <path d="M 648 344 Q 650 355 660 357 Q 650 359 648 370 Q 646 359 636 357 Q 646 355 648 344 Z" fill="#FF7A6B" />
+          <path d="M 330 116 Q 332 124 340 126 Q 332 128 330 136 Q 328 128 320 126 Q 328 124 330 116 Z" fill="#35D6A4" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Piero Jerí. Hecho con café y buenas ideas.</p>
+      <nav class="footer-links" aria-label="Redes">
+        <a href="#">Dribbble</a>
+        <a href="#">Behance</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
